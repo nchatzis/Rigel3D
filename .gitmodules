@@ -1,0 +1,3 @@
+[submodule "rigel3d/representations/mesh/flexicubes"]
+	path = rigel3d/representations/mesh/flexicubes
+	url = https://github.com/MaxtirError/FlexiCubes.git
